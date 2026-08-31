@@ -15,3 +15,4 @@
 
 - JavaScript Assignment
 # Python Assignment Solutions
+# Django project with AI model (ai_learning_hub)
